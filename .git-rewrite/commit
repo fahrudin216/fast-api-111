@@ -1,0 +1,26 @@
+tree 00b793be7c6f79236497667b53f101bfd6ec7836
+parent 4617e2e7e4403e4c0b8c3086e05a3bce45d3fa73
+author alm <alonme@users.noreply.github.com> 1710179110 +0200
+committer GitHub <noreply@github.com> 1710179110 +0000
+gpgsig -----BEGIN PGP SIGNATURE-----
+ 
+ wsFcBAABCAAQBQJl70MmCRC1aQ7uu5UhlAAAsBsQAFGqSj+bEGB7525YeMEwJtLz
+ woUJjIYoFprOPcTYY27ji8OlAsWIuspE9819hulL3EowoK8JnSlmnhPdkvzNpe4X
+ WU8UR1TNZ+rp/KYhq9oPTFT3MWW5kM1jLmasK+/gsqdZan8UNq87LV3nEHcd6YYL
+ MTqQtMYT7duEBtebeHZPE3P5WTkAAN82A4Xv9U15tyE7e5DQMIQoPRwFMr7yyKfS
+ 49GqTnORvWq6frUmO2Bk+6GZJ3RvKz2YK9J90x4tcCzxJFqMLtFDmBXhtFPIgKfk
+ u4A5/YZH5XVS8of3rLb+ItEtBA89CXG9zBYiIIJOOdIhYHvkk6+fUakROVmXX1A6
+ uf3snMRDZ8k0izA8dn9OwRDO8bab3lAx/U3dCUrCi4auLdc/3g5aPAYvVCKb1wga
+ d6HV28GBFOoa678RJcjJ0NNb6stt0lov2BFXzfmVx1MS3yuSPm+b8GaGUtSbRy82
+ Ac0F/UyRy7/60wJ8mO/qI4dhi2vvQqRx6dtlubFancN72QJxKUhuJvRxn8ZNvYOb
+ iOB2Tb57JzMl8qTTe3gWyqT6pcn8RiP1ohF/9uYh+DMHjqeBYzhaRwv7aQ4aCCcR
+ KZhikUxJzZUfXuxPvOyQstXwB+mn92VkackJgwhd7IBC6eSbfKBhR1ERxZmgylup
+ xZks1j9Upyp/LV7wilEk
+ =5tjb
+ -----END PGP SIGNATURE-----
+ 
+
+⬆ Add `uvicorn[standard] to include `watchgod` and `uvloop` (#438)
+
+Co-authored-by: AlonMenczer <alonm@spotnix.io>
+Co-authored-by: Sebastián Ramírez <tiangolo@gmail.com>
